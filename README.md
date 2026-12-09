@@ -13,8 +13,6 @@ By Arvrita. Version 0.1, an early release.
 
 ## Set it up
 
-> The model file isn't on Hugging Face yet. This note goes away when it is.
-
 1. Install [llama.cpp](https://github.com/ggml-org/llama.cpp), the program that runs the model. On a Mac:
 
    ```bash
