@@ -1,0 +1,8 @@
+# Models and test data are downloaded, not stored here
+*.gguf
+bench/*.jsonl
+
+__pycache__/
+.venv/
+converter/
+.DS_Store
