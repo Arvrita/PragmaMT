@@ -11,6 +11,8 @@ By Arvrita. Version 0.1, an early release.
 | kal main nahi aa paunga yaar | i can't come tomorrow man |
 | Я завтра не приду. | I won't come tomorrow. |
 
+Try it online at [arvrita.com/try](https://arvrita.com/try/). There's nothing to install, and nothing you type is saved.
+
 ## Set it up
 
 1. Install [llama.cpp](https://github.com/ggml-org/llama.cpp), the program that runs the model. On a Mac:
